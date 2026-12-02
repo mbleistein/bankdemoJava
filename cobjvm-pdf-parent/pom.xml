@@ -9,7 +9,8 @@
       <module>../coboljvm-pdf</module>
       <module>../coboljvm-loanamortclient</module> 
       <module>../coboljvm_cryptapis</module>  
-      <module>../bankdemoBatchJVM</module> 
+      <module>../bankdemoBatchJVM</module>
+      <module>../bankdemoVSAMAscii</module>       
       <module>../BankdemoBatchReport</module>      
       <module>../common-coboljvm-dist</module>                          
   </modules>  

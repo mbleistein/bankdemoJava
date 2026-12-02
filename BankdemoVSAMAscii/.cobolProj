@@ -30,6 +30,9 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/Python/__pycache__" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/maven-archiver" type="mfpath"/>
       </copybook-paths>
       <build-precedence-paths>
          <path enabled="true" name="/BankdemoVSAMAscii" type="mfpath"/>
@@ -60,6 +63,9 @@
          <path enabled="true" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="true" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
          <path enabled="true" name="/BankdemoVSAMAscii/Python/__pycache__" type="mfpath"/>
+         <path enabled="true" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="true" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
+         <path enabled="true" name="/BankdemoVSAMAscii/target/maven-archiver" type="mfpath"/>
       </build-precedence-paths>
       <configurations default="New Configuration" linkedWith="2017">
          <configuration commonDirectivesConfigData="" commonDirectivesState="off" description="New Configuration" type="all_dll">
@@ -150,6 +156,9 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/Python/__pycache__" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/maven-archiver" type="mfpath"/>
       </imscopy-paths>
       <jcl-include-paths>
          <path enabled="true" name="/BankdemoVSAMAscii" type="mfpath"/>
@@ -182,6 +191,9 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/Python/__pycache__" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/maven-archiver" type="mfpath"/>
       </jcl-include-paths>
       <asmmacro-paths>
          <path enabled="true" name="/BankdemoVSAMAscii" type="mfpath"/>
@@ -214,6 +226,9 @@
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/system/logs/xalogs" type="mfpath"/>
          <path enabled="false" name="/BankdemoVSAMAscii/Python/__pycache__" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/antrun" type="mfpath"/>
+         <path enabled="false" name="/BankdemoVSAMAscii/target/maven-archiver" type="mfpath"/>
       </asmmacro-paths>
       <dependent-projects/>
       <asm_link_settings>
